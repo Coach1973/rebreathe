@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>《重新呼吸》網頁｜配圖提示詞清單（23 張）</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@600;900&family=Noto+Sans+TC:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f7efe3;--card:#fffaf2;--text:#2a2420;--dim:#5e534a;--sun:#e8743b;--sage:#3d6b52;--hair:rgba(42,36,32,.15)}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Noto Sans TC",sans-serif;font-size:21px;line-height:1.8;background:var(--bg);color:var(--text)}
+.wrap{max-width:1100px;margin:0 auto;padding:70px 26px 120px}
+h1{font-family:"Noto Serif TC",serif;font-weight:900;font-size:clamp(40px,5vw,64px);line-height:1.2}
+h2{font-family:"Noto Serif TC",serif;font-size:32px;margin:60px 0 16px}
+.k{font-size:20px;letter-spacing:.3em;color:var(--sun);font-weight:700}
+.how{background:var(--card);border:1px solid var(--hair);border-radius:20px;padding:26px 30px;margin-top:30px}
+.how li{margin-left:1.2em}
+.style{background:#2a2420;color:#f7efe3;border-radius:20px;padding:26px 30px;font-family:ui-monospace,Menlo,monospace;font-size:20px;line-height:1.7}
+.item{background:var(--card);border:1px solid var(--hair);border-radius:20px;padding:26px 28px;margin-top:20px;display:grid;grid-template-columns:110px 1fr;gap:10px 24px}
+.no{font-family:"Noto Serif TC",serif;font-weight:900;font-size:64px;line-height:1;color:var(--sun)}
+.meta{font-size:20px;color:var(--dim)}
+.meta b{color:var(--text)}
+pre{white-space:pre-wrap;word-break:break-word;font-family:ui-monospace,Menlo,monospace;font-size:20px;line-height:1.65;background:#f3e8d8;border-radius:12px;padding:16px 18px;margin-top:10px}
+button{font:inherit;font-size:20px;font-weight:700;padding:10px 22px;border-radius:99px;border:0;background:var(--sun);color:#fff;cursor:pointer;margin-top:12px}
+button.alt{background:var(--sage)}
+.span{grid-column:2}
+@media(max-width:700px){.item{grid-template-columns:1fr}.span{grid-column:1}}
+.toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,120px);background:#e9c46a;padding:12px 24px;border-radius:99px;font-weight:700;font-size:20px;transition:transform .3s}
+.toast.show{transform:translate(-50%,0)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <p class="k">IMAGE PROMPTS · 配圖清單</p>
+  <h1>《重新呼吸》網頁<br>23 張配圖提示詞</h1>
+  <div class="how">
+    <p><strong>使用方式</strong></p>
+    <ol>
+      <li>每一張都已經把「統一畫風」寫在提示詞最後，直接複製整段給生圖 AI 即可，整個網頁的畫風就會一致。</li>
+      <li>出圖後，請依編號命名為 <b>01.webp、02.webp……23.webp</b>（jpg、png 也可以），放進網頁旁邊的 <b>images</b> 資料夾，網頁會自動換上。</li>
+      <li>或者直接把圖傳回這個對話，我幫你放進去。</li>
+    </ol>
+  </div>
+  <h2>統一畫風（已附在每段提示詞裡）</h2>
+  <div class="style" id="styleCard"></div>
+  <p class="meta" style="margin-top:10px">第 11–15 張（1957 年美國醫院）用同一畫風，但色調改為復古的青綠與棕褐色。</p>
+  <p><button class="alt" id="copyAll">一次複製全部 23 段</button></p>
+  <h2>逐張提示詞</h2>
+  <div id="list"></div>
+</div>
+<div class="toast" id="toast"></div>
+<script>
+const STYLE="Style: soft cinematic painterly illustration, gouache and watercolor texture with visible paper grain, warm palette of dawn amber, coral and sage green set against deep indigo night shadows, gentle volumetric light, Taiwanese / East Asian people and settings, hopeful and dignified mood, faces calm and respectful, no text, no letters, no watermark, no logo.";
+const STYLE_RETRO="Style: soft cinematic painterly illustration, gouache and watercolor texture with visible paper grain, muted vintage 1950s palette of teal, sepia and cream, gentle window light, American mid-century hospital setting, dignified and humane mood, no gore, no text, no letters, no watermark, no logo.";
+const P=[
+['01','首頁主視覺（滿版背景）','16:9 橫式，建議 2400×1350',"A wide cinematic dawn over Kaohsiung harbor, Taiwan: the sky turning from deep indigo night into amber and coral sunrise, soft mist on calm water, a lone woman in her late fifties with short hair standing on the pier seen from behind, arms slightly open, taking a slow deep breath, a few seabirds in the distance, large empty sky area in the center for headline text, quiet and hopeful.",0],
+['02','序章：那一晚的節目專訪','4:3 橫式',"A warm intimate podcast studio at 7 pm, two Taiwanese women seated across a small wooden table with professional microphones, the guest is a gentle woman in her late fifties with short hair and a soft smile, the host listening attentively, a large banyan tree mural with hanging aerial roots on the wall behind them, warm lamp light, cups of tea, deep blue night outside the window.",0],
+['03','第 1 章：小女孩的南丁格爾夢','4:3 橫式',"A little Taiwanese girl around eight years old in a 1960s rural home, sitting at a wooden desk reading an illustrated storybook by the glow of an old oil lamp, the page shows a nurse holding a lamp (no readable words), her eyes full of wonder and determination, simple room, warm lamplight in a dark blue night.",0],
+['04','第 2 章：金門前線的戰地護士','16:9 橫式',"Kinmen island frontline during Taiwan's martial-law era of the 1980s at dusk: a 23-year-old Taiwanese military nurse in an olive-green army nurse uniform and cap walking along a path between traditional granite Minnan houses with swallowtail roofs and golden sorghum fields, a modest field-hospital tent and sandbags in the background, a single lantern glowing, brave and composed expression, quiet tension, no weapons in focus, no violence.",0],
+['05','第 2 章：病床邊的生離死別','4:3 橫式',"Inside a dim 1980s field hospital ward at night, a young Taiwanese military nurse gently holding the hand of an elderly wounded soldier lying in a simple iron bed, a small desk lamp casting a warm circle of light, compassion and quiet grief, the moment of farewell shown with dignity, no blood, no injuries visible.",0],
+['06','第 3 章：三十年白衣歲月','16:9 橫式',"A poetic time-lapse style composition of one Taiwanese nurse across thirty years: from a young army nurse, to a head nurse in a respiratory care unit beside ventilator equipment, to a mature woman teaching nursing students, to a caregiver kneeling beside an elderly person in a long-term care home, the figures flowing left to right along a softly lit hospital corridor, light shifting from cool blue to warm gold.",0],
+['07','第 4 章：那張診斷書','4:3 橫式',"A Taiwanese woman in her mid fifties with short hair, wearing a cardigan, standing alone in front of a glowing medical lightbox showing a chest X-ray of lungs, seen in soft profile, her expression calm and accepting rather than afraid, one hand resting over her chest, quiet clinic at evening, cool blue tones with a small warm light on her face.",0],
+['08','第 4 章：好好說再見','4:3 橫式',"Close, tender scene on a wooden table: handwritten thank-you letters and cards (no readable text), a pot of oolong tea, an old photograph of young nurses, and two pairs of hands, one older woman's hand holding a friend's hand, soft late-afternoon light through a window, gratitude and peaceful farewell.",0],
+['09','第 5 章：放下之後','16:9 橫式',"A Taiwanese woman in her fifties standing on a hillside at the very first light of dawn, opening her hands as a flock of small paper-white birds and glowing light petals rises from her palms into the sky, symbolising letting go of resentment and fear, wind gently moving her clothes, the dark night above slowly breaking into peach and gold.",0],
+['10','第 6 章：重新呼吸的早晨','4:3 橫式',"Early morning in a simple Taiwanese apartment, a woman in her late fifties standing by an open window with sheer curtains blowing, eyes closed, taking a deep peaceful breath, sunlight pouring across her face, a green potted plant and a cup of warm water on the sill, feeling of rebirth and gratitude, bright and airy.",0],
+['11','Mr. Wright 第一幕：病危','4:3 橫式',"1957 American hospital ward in Long Beach, California: a gravely ill middle-aged white man lying in a hospital bed, pale and exhausted, an old oxygen tank beside the bed, a doctor in a white coat and a nurse in a 1950s cap standing by with concern, late afternoon light through tall windows, sombre but humane, no visible tumors, no gore.",1],
+['12','Mr. Wright 第二幕：新藥奇蹟','4:3 橫式',"The same 1950s American hospital: the same middle-aged man now out of bed, walking down the bright ward corridor in a robe, laughing and joking with two smiling nurses in 1950s uniforms, sunlight flooding in, an astonished doctor watching from a doorway holding a clipboard, joyful and surprising.",1],
+['13','Mr. Wright 第三幕：一則新聞','4:3 橫式',"The same man sitting on the edge of his hospital bed in the 1950s reading a newspaper, the headline area blurred and unreadable, his face falling into shadow and doubt, the light in the room dimming, a single wilting flower in a glass on the bedside table, quiet emotional collapse.",1],
+['14','Mr. Wright 第四幕：一針清水','4:3 橫式',"Close-up in a 1950s hospital room: a kind but serious doctor's hands holding a glass syringe filled with perfectly clear water, catching a beam of light like a small star, in the soft background the hopeful face of the patient looking up at the doctor, theme of belief and the placebo effect.",1],
+['15','Mr. Wright 第五幕：希望熄滅','4:3 橫式',"An empty 1950s hospital bed by a tall window at dusk, neatly made, a folded newspaper (unreadable) on the blanket, the last orange light fading on the wall, a faint silhouette of birds leaving outside, quiet and respectful sense of loss, no person shown.",1],
+['16','東西方智慧主視覺','16:9 橫式',"A harmonious split composition: on the left, Eastern wisdom — an ancient Chinese medicine scene with an unrolled bamboo-slip scroll, a scholar's brush, acupuncture meridian figure and the five elements (wood, fire, earth, metal, water) as softly glowing symbols; on the right, Western science — a vintage brass microscope, a softly glowing human brain and heart drawn as scientific illustration, a stethoscope; both halves joined in the center by a single flowing ribbon of golden breath light forming a gentle circle, balanced and elegant.",0],
+['17','路跑：同事組隊一起練跑','4:3 橫式',"A small team of four Taiwanese office coworkers of different ages in casual running clothes jogging together along Kaohsiung's Love River at sunset, laughing and encouraging each other, one older team member giving a thumbs-up, city lights beginning to glow, friendly team spirit and health.",0],
+['18','放下練習：石頭變成光','16:9 橫式',"Symbolic illustration: a pair of open hands releasing several heavy dark grey river stones, and as each stone falls away it transforms into glowing warm golden light orbs floating upward into a dawn sky, deep indigo at the top turning into soft amber, sense of relief and lightness.",0],
+['19','中華身心平衡推廣協會：社區講座','4:3 橫式',"A cheerful community health talk in a Taiwanese neighborhood activity center: a warm woman in her late fifties with short hair speaking at the front, smiling elderly residents seated on plastic chairs nodding and laughing, volunteers in matching vests handing out cups of tea, a simple red banner on the wall with no readable text, bright and heart-warming.",0],
+['20','動起來：穿上球鞋的第一步','16:9 橫式',"Close-up at sunrise of a Taiwanese woman in her fifties sitting on a doorstep tying the laces of bright coral running shoes, golden morning light streaming in from an open door, a quiet residential lane outside with potted plants and scooters, dew sparkling, the feeling of a brand new beginning.",0],
+['21','2027 港都公益路跑：起跑','16:9 橫式',"Thousands of joyful runners of all ages streaming along the Kaohsiung harbor waterfront at sunrise, the Pier-2 Art Center warehouses and the wave-shaped Kaohsiung Music Center towers in the background, sky glowing pink and gold, colorful running clothes, families, elders and children, confetti-like light in the air, celebratory and international atmosphere, no readable signs.",0],
+['22','路跑：祖孫一起健走','4:3 橫式',"A grandmother and her young grandchild holding hands while walking in a 5K charity walk along a sunny harbor promenade, both wearing race bibs with no readable numbers, the child laughing and pointing ahead, other walkers behind them, warm morning light, love across generations.",0],
+['23','分享預覽圖（LINE / Facebook 縮圖）','1200×630 橫式',"A minimalist hopeful share-card illustration: a glowing sunrise over a calm harbor horizon, a single small figure in running shoes stepping forward on a path of light, deep indigo sky melting into amber and coral, large clean empty area on the left for a title to be added later, strong simple composition readable at small size.",0]
+];
+const list=document.getElementById('list');document.getElementById('styleCard').textContent=STYLE;
+const full=p=>p[3]+"\n\n"+(p[4]?STYLE_RETRO:STYLE);
+P.forEach(p=>{const d=document.createElement('div');d.className='item';
+ d.innerHTML=`<div class="no">${p[0]}</div><div><p><strong>${p[1]}</strong></p><p class="meta">檔名 <b>${p[0]}.webp</b>　·　比例 ${p[2]}</p></div><div class="span"><pre></pre><button>複製這段</button></div>`;
+ d.querySelector('pre').textContent=full(p);
+ d.querySelector('button').onclick=()=>copy(full(p),'已複製第 '+p[0]+' 張');list.appendChild(d);});
+document.getElementById('copyAll').onclick=()=>copy(P.map(p=>'【'+p[0]+'】'+p[1]+'（'+p[2]+'）\n'+full(p)).join('\n\n'),'已複製全部 23 段');
+function copy(t,m){navigator.clipboard.writeText(t).then(()=>{const e=document.getElementById('toast');e.textContent=m;e.classList.add('show');setTimeout(()=>e.classList.remove('show'),2000);});}
+</script>
+</body>
+</html>
