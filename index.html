@@ -125,6 +125,8 @@ figcaption{font-size:20px;color:var(--ink-dim);margin-top:12px;line-height:1.6}
 .sunrise .sun{position:absolute;left:50%;bottom:16%;width:340px;height:340px;margin-left:-170px;border-radius:50%;
   background:radial-gradient(circle,#fff3d6 0%,#ffd28a 35%,rgba(244,162,97,0) 70%);transform:translateY(var(--sy,120px));transition:transform .1s linear}
 .sunrise .inner{position:relative;z-index:2;padding:0 28px}
+.sunrise .inner::before{content:"";position:absolute;inset:-10% -10% -30% -10%;z-index:-1;pointer-events:none;
+  background:radial-gradient(ellipse 62% 62% at 50% 56%,rgba(42,18,24,.74) 0%,rgba(42,18,24,.62) 60%,rgba(42,18,24,0) 100%)}
 .sunrise h2{color:#fff8ee;text-shadow:0 4px 30px rgba(80,30,20,.4);font-size:clamp(46px,7vw,104px)}
 .sunrise p{font-family:var(--serif);font-size:clamp(24px,2.4vw,32px);color:#fff4e6;max-width:24em;margin:0 auto;text-shadow:0 2px 18px rgba(80,30,20,.5)}
 
