@@ -791,5 +791,7 @@ document.getElementById('shLine').href='https://social-plugins.line.me/lineit/sh
 document.getElementById('shFb').href='https://www.facebook.com/sharer/sharer.php?u='+encodeURIComponent(URL_);
 document.getElementById('shCopy').onclick=async()=>{try{await navigator.clipboard.writeText(URL_);toast('連結已複製');}catch(e){toast('請長按網址列複製連結');}};
 </script>
+<!-- 窄螢幕漢堡選單：章節連結自動複製頂部選單（共用模組 /static/nav-burger.js） -->
+<script src="/static/nav-burger.js?v=1" defer data-links=".bar nav a" data-host=".bar" data-bp="900" data-btn-bg="rgba(17,19,28,.6)" data-btn-fg="#f3ece0" data-btn-ring="rgba(243,236,224,.5)" data-panel-bg="#11131c" data-panel-fg="#f3ece0" data-accent="#f4a261" data-line="rgba(243,236,224,.14)"></script>
 </body>
 </html>
