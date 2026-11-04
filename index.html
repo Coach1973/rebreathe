@@ -284,6 +284,16 @@ footer a{color:var(--ink)}
     <a href="#hay">情緒對照</a>
     <a href="#move">動起來</a>
   </nav>
+  <nav class="mob-only" aria-label="全部章節" style="display:none">
+    <a href="#story">生命故事</a>
+    <a href="#sunrise">重新呼吸</a>
+    <a href="#belief">信念的力量</a>
+    <a href="#eastwest">東西智慧</a>
+    <a href="#hay">情緒對照</a>
+    <a href="#release">放下石頭</a>
+    <a href="#move">動起來</a>
+    <a href="#share">把希望傳出去</a>
+  </nav>
 </header>
 
 <main id="top">
@@ -621,7 +631,7 @@ footer a{color:var(--ink)}
 </section>
 
 <!-- ================= SHARE ================= -->
-<section class="share pad grain">
+<section class="share pad grain" id="share">
   <div class="wrap">
     <p class="kicker">2026.11.03 · 送給世界的禮物</p>
     <h2>把這份希望，<br>傳給你在乎的人。</h2>
@@ -792,6 +802,6 @@ document.getElementById('shFb').href='https://www.facebook.com/sharer/sharer.php
 document.getElementById('shCopy').onclick=async()=>{try{await navigator.clipboard.writeText(URL_);toast('連結已複製');}catch(e){toast('請長按網址列複製連結');}};
 </script>
 <!-- 窄螢幕漢堡選單：章節連結自動複製頂部選單（共用模組 /static/nav-burger.js） -->
-<script src="/static/nav-burger.js?v=1" defer data-links=".bar nav a" data-host=".bar" data-bp="900" data-btn-bg="rgba(17,19,28,.6)" data-btn-fg="#f3ece0" data-btn-ring="rgba(243,236,224,.5)" data-panel-bg="#11131c" data-panel-fg="#f3ece0" data-accent="#f4a261" data-line="rgba(243,236,224,.14)"></script>
+<script src="/static/nav-burger.js?v=1" defer data-links=".mob-only a" data-host=".bar" data-bp="900" data-btn-bg="rgba(17,19,28,.6)" data-btn-fg="#f3ece0" data-btn-ring="rgba(243,236,224,.5)" data-panel-bg="#11131c" data-panel-fg="#f3ece0" data-accent="#f4a261" data-line="rgba(243,236,224,.14)"></script>
 </body>
 </html>
